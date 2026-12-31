@@ -18,7 +18,7 @@ That's the purpose of Git stash.
 Understand the Git stash workflow
 Working Directory -> git stash -> Stash Storage -> Working Directory becomes clean -> Switch branches -> Complete urgent work -> Return to feature -> git stash pop -> Changes restored
 
-**Lab**
+**Lab:**
 
 mkdir Git-and-GitHub-Stash
 cd Git-and-GitHub-Stash
@@ -29,22 +29,28 @@ git commit -m "Initial application version"
 
 Let's modify app.txt:
 echo "New login functionality" >> app.txt
+
 Create another file:
 echo "Login page development" > login.txt
+
 Check Git status:
 git status
+
 Expected output will look similar to:
 On branch main
 Changes not staged for commit:
   modified: app.txt
 Untracked files:
   login.txt
+
 You currently have:
 •	One modified tracked file.
 •	One untracked file.
+
 git stash
 Expected output:
 Saved working directory and index state WIP on main
+
 git status
 You should see:
 On branch main
