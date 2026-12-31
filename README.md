@@ -1,7 +1,9 @@
-Git Stash: Temporarily Save Your Changes
+**Git Stash: Temporarily Save Your Changes**
+
 Now imagine you're working on a new feature, but suddenly your manager asks you to fix an urgent production bug.
 Your current feature is not finished. You don't want to commit incomplete code, and you need to switch to another branch.
 Git stash temporarily stores your uncommitted changes and gives you a clean working directory and can restore those changes later.
+
 For example:
 1.	You're working on a login feature.
 2.	You modify three files.
@@ -12,15 +14,19 @@ For example:
 7.	You return to your feature branch.
 8.	You restore your stashed changes.
 That's the purpose of Git stash.
+
 Understand the Git stash workflow
-Working Directory  git stash  Stash Storage Working Directory becomes clean  Switch branches  Complete urgent work Return to feature  git stash pop  Changes restored
-Prepare a demonstration repository
-mkdir stash-demo
-cd stash-demo
+Working Directory -> git stash -> Stash Storage -> Working Directory becomes clean -> Switch branches -> Complete urgent work -> Return to feature -> git stash pop -> Changes restored
+
+**Lab**
+
+mkdir Git-and-GitHub-Stash
+cd Git-and-GitHub-Stash
 git init
 echo "Application Version 1" > app.txt
 git add app.txt
 git commit -m "Initial application version"
+
 Let's modify app.txt:
 echo "New login functionality" >> app.txt
 Create another file:
