@@ -74,8 +74,6 @@ nothing to commit, working tree clean
 You have now temporarily stored both the modified tracked file and the untracked file.
 
 Check your stash list
-Git can store multiple stashes.
-To view them:
 git stash list
 Example output:
 stash@{0}: WIP on main: abc1234 Initial application version
@@ -90,11 +88,8 @@ Git assigns these references automatically.
 Restore changes using git stash apply
 Suppose you want to restore the latest stash but keep it in stash storage.
 git stash apply
-This restores the latest stash.
 git status
 Your saved changes should return.
-Important difference: git stash apply restores the changes but keeps the stash entry in storage.
-You can check:
 git stash list
 The stash should still be listed.
 
@@ -103,6 +98,7 @@ First, return to a clean working directory if necessary. In this separate demo r
 The command is:
 git stash pop
 It restores the latest stash and removes that stash entry if the restoration succeeds.
+
 Difference between apply and pop
 git stash apply
 •	Restores saved changes.
@@ -136,10 +132,12 @@ To delete one specific stash:
 git stash drop stash@{0}
 To remove all stash entries:
 git stash clear
+
 Caution
 git stash clear removes all stash entries. Don't run it if you still need any saved work.
 Important Git stash commands
-Command	Purpose
+
+# Command	Purpose
 git stash	Save tracked changes
 git stash -u	Save tracked and untracked changes
 git stash list	List saved stashes
@@ -151,7 +149,7 @@ git stash show -p	View detailed changes
 git stash drop	Delete a particular stash
 git stash clear	Delete all stashes
 
-Real-world DevOps example
+# Real-world DevOps example
 Imagine you're working in a software company.
 Your current branch:
 feature-payment
